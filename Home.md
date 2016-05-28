@@ -1,8 +1,8 @@
-# List of tasks (when completed, delete from list)
+# List of improvements to make
 
-- Basic evaluation function (2)
-- Elementary negamax search with iterative deepening (10)
-- Move generation (10)
-- Board to FEN function (5)
+- Improved evaluation function (pawn structure, etc.) --> tune using neural nets
+- Hash Zobrist each move instead of all at once (save hashing time)
+- Futility pruning
+
 
 
