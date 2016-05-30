@@ -6,5 +6,10 @@
 - Include piece values in piece-square table (maybe - depends on neural net)
 - Write functions to come up with feature values (i.e. rooks on open files, etc.)
 
+# Speed improvements
+- futility pruning
+- razoring
+- d pruning
+
 
 
