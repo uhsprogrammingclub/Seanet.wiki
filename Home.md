@@ -10,6 +10,6 @@
 - futility pruning
 - razoring
 - d pruning
-
+- Late Move Reductions
 
 
